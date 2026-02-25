@@ -4,6 +4,7 @@ public class Main {
          papa.mostrarInformacion();
 
          Hija hija=new Hija("Ferrari","84RJFN",190,"400cc");
+         hija.mostrarInformacion();
 
 
 
