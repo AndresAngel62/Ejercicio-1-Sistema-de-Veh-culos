@@ -1,5 +1,5 @@
 //Clase
-public class Hija {
+public class Hija extends Padre{
     //Atributos
     protected String cilindrada;
     //Constructor
